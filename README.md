@@ -2,13 +2,17 @@
 
 A camera-controlled arcade game where your hands become the controls. Sweep through incoming ninjas, avoid dynamite, and survive increasingly busy waves.
 
-I'm developing Whack Attack as a mobile game, starting with a browser prototype to explore the gameplay and moving into Unity for Android and iOS. The focus is responsive movement, clear hit feedback, and short sessions that are easy to pick up.
+**Whack Attack is now live on the App Store!** The published iOS game launched in November 2026 with on-device hand tracking, optional touch controls, ten story chapters, endless mode, local two-player gameplay, leaderboards and cosmetics.
+
+**[Download on the App Store](https://apps.apple.com/gb/app/whack-attack/id6825754515)** | [Official website](https://playwhackattack.netlify.app)
+
+This repository is a historical snapshot of the early Unity test port, not the source code or documentation of the current released game. The sections below describe that prototype as it stood during development.
 
 ![Moonlit dojo environment](Assets/WhackAttack/Art/Maps/rooftop.png)
 
 *One of the included environment images; this is background artwork, not a screenshot of the Unity build.*
 
-## Current build
+## Historical prototype build
 
 This repository contains the first Unity test port. The gameplay and native tracking integrations are implemented in source, but Unity compilation and physical-device testing are still pending. The menus and character models are simpler than those in the browser prototype.
 
@@ -55,7 +59,7 @@ See [START-HERE.md](START-HERE.md) for the full setup guide and troubleshooting.
 
 The scene, editable prefabs, and tuning assets are generated during the first Unity import. Subsequent imports preserve them. This version uses Unity's built-in renderer.
 
-## Next milestones
+## Original prototype milestones
 
 - Complete the first Unity import and Android device build.
 - Validate camera orientation, hand association, tracking loss, and sustained performance.
